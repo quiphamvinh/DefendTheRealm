@@ -23,11 +23,17 @@ public class CombatChaseState : CombatState
             return;
         }
 
-        float distance = Vector3.Distance(combatUnit.transform.position, combatUnit.CurrentTarget.transform.position);
+        float distance = Vector3.Distance(
+            combatUnit.transform.position,
+            combatUnit.CurrentTarget.transform.position
+        );
 
         if (distance <= combatUnit.AttackRange)
         {
             combatUnit.ChangeState(new CombatAttackState(combatUnit));
+            return;
         }
+
+        combatUnit.MoveToTarget();
     }
 }

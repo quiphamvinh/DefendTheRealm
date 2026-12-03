@@ -2,15 +2,8 @@ using UnityEngine;
 
 public class CombatUnitController : MonoBehaviour
 {
-    [Header("Detection Settings")]
-    [SerializeField] private float detectionRange = 5f;
-
-    [Header("Attack Settings")]
-    [SerializeField] private int damage = 10;
-
-    [SerializeField] private float attackRange = 1.5f;
-
-    [SerializeField] private float attackCooldown = 1f;
+    [Header("Combat Data")]
+    [SerializeField] private CombatUnitData unitData;
 
     private float attackTimer;
 
@@ -22,11 +15,25 @@ public class CombatUnitController : MonoBehaviour
 
     public EnemyController CurrentTarget => currentTarget;
 
-    public float AttackRange => attackRange;
+    public float AttackRange => unitData.AttackRange;
 
     private void Awake()
     {
+        if (unitData == null)
+        {
+            Debug.LogError("CombatUnitData is missing!", this);
+            enabled = false;
+            return;
+        }
+
         movement = GetComponent<UnitMovement>();
+
+        if (movement == null)
+        {
+            Debug.LogError("UnitMovement is missing!", this);
+            enabled = false;
+            return;
+        }
 
         ChangeState(new CombatIdleState(this));
     }
@@ -75,7 +82,7 @@ public class CombatUnitController : MonoBehaviour
         {
             float distance = Vector3.Distance(transform.position, enemy.transform.position);
 
-            if (distance < closestDistance && distance <= detectionRange)
+            if (distance < closestDistance && distance <= unitData.DetectionRange)
             {
                 closestDistance = distance;
                 closestEnemy = enemy;
@@ -85,8 +92,6 @@ public class CombatUnitController : MonoBehaviour
         if (closestEnemy != null)
         {
             currentTarget = closestEnemy;
-
-            movement.MoveTo(currentTarget.transform.position);
 
             Debug.Log($"Target Found: {currentTarget.name}");
         }
@@ -101,7 +106,7 @@ public class CombatUnitController : MonoBehaviour
 
         attackTimer += Time.deltaTime;
 
-        if (attackTimer >= attackCooldown)
+        if (attackTimer >= unitData.AttackCooldown)
         {
             attackTimer = 0f;
 
@@ -109,7 +114,7 @@ public class CombatUnitController : MonoBehaviour
 
             if (targetHealth != null)
             {
-                targetHealth.TakeDamage(damage);
+                targetHealth.TakeDamage(unitData.Damage);
                 Debug.Log("Combat Unit Attacked Enemy");
             }
 

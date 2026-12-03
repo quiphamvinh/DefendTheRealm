@@ -469,10 +469,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 72fc37a7b59d1aa479843afe5c132dba, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  detectionRange: 5
-  damage: 10
-  attackRange: 1.5
-  attackCooldown: 1
+  unitData: {fileID: 11400000, guid: b0553ee30c9d0814eadf825c7b09354f, type: 2}
 --- !u!114 &1137081738
 MonoBehaviour:
   m_ObjectHideFlags: 0

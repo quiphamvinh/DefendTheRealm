@@ -3,16 +3,12 @@
   "WorkspaceRootPath": "C:\\Game Unity\\DefendTheRealm\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{0421FA2B-996B-70C1-EA81-16B2F7CE6B23}|Assembly-CSharp.csproj|C:\\Game Unity\\DefendTheRealm\\assets\\_project\\scripts\\gameplay\\combat\\states\\combatattackstate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{0421FA2B-996B-70C1-EA81-16B2F7CE6B23}|Assembly-CSharp.csproj|solutionrelative:assets\\_project\\scripts\\gameplay\\combat\\states\\combatattackstate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{0421FA2B-996B-70C1-EA81-16B2F7CE6B23}|Assembly-CSharp.csproj|C:\\Game Unity\\DefendTheRealm\\assets\\_project\\scripts\\gameplay\\combat\\combatunitcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{0421FA2B-996B-70C1-EA81-16B2F7CE6B23}|Assembly-CSharp.csproj|solutionrelative:assets\\_project\\scripts\\gameplay\\combat\\combatunitcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{0421FA2B-996B-70C1-EA81-16B2F7CE6B23}|Assembly-CSharp.csproj|c:\\game unity\\defendtherealm\\assets\\_project\\scripts\\gameplay\\combat\\states\\combatidlestate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{0421FA2B-996B-70C1-EA81-16B2F7CE6B23}|Assembly-CSharp.csproj|solutionrelative:assets\\_project\\scripts\\gameplay\\combat\\states\\combatidlestate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{0421FA2B-996B-70C1-EA81-16B2F7CE6B23}|Assembly-CSharp.csproj|c:\\game unity\\defendtherealm\\assets\\_project\\scripts\\gameplay\\combat\\states\\combatattackstate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0421FA2B-996B-70C1-EA81-16B2F7CE6B23}|Assembly-CSharp.csproj|solutionrelative:assets\\_project\\scripts\\gameplay\\combat\\states\\combatattackstate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{0421FA2B-996B-70C1-EA81-16B2F7CE6B23}|Assembly-CSharp.csproj|C:\\Game Unity\\DefendTheRealm\\assets\\_project\\scripts\\gameplay\\combat\\states\\combatstate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -21,6 +17,14 @@
     {
       "AbsoluteMoniker": "D:0:0:{0421FA2B-996B-70C1-EA81-16B2F7CE6B23}|Assembly-CSharp.csproj|C:\\Game Unity\\DefendTheRealm\\assets\\_project\\scripts\\gameplay\\combat\\states\\combatchasestate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{0421FA2B-996B-70C1-EA81-16B2F7CE6B23}|Assembly-CSharp.csproj|solutionrelative:assets\\_project\\scripts\\gameplay\\combat\\states\\combatchasestate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0421FA2B-996B-70C1-EA81-16B2F7CE6B23}|Assembly-CSharp.csproj|C:\\Game Unity\\DefendTheRealm\\assets\\_project\\scripts\\gameplay\\combat\\states\\combatidlestate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0421FA2B-996B-70C1-EA81-16B2F7CE6B23}|Assembly-CSharp.csproj|solutionrelative:assets\\_project\\scripts\\gameplay\\combat\\states\\combatidlestate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0421FA2B-996B-70C1-EA81-16B2F7CE6B23}|Assembly-CSharp.csproj|C:\\Game Unity\\DefendTheRealm\\assets\\_project\\scripts\\gameplay\\units\\unitmovement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0421FA2B-996B-70C1-EA81-16B2F7CE6B23}|Assembly-CSharp.csproj|solutionrelative:assets\\_project\\scripts\\gameplay\\units\\unitmovement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{0421FA2B-996B-70C1-EA81-16B2F7CE6B23}|Assembly-CSharp.csproj|C:\\Game Unity\\DefendTheRealm\\assets\\_project\\scripts\\gameplay\\enemy\\enemycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -53,10 +57,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{0421FA2B-996B-70C1-EA81-16B2F7CE6B23}|Assembly-CSharp.csproj|C:\\Game Unity\\DefendTheRealm\\assets\\_project\\scripts\\gameplay\\resource\\resourcetype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{0421FA2B-996B-70C1-EA81-16B2F7CE6B23}|Assembly-CSharp.csproj|solutionrelative:assets\\_project\\scripts\\gameplay\\resource\\resourcetype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{0421FA2B-996B-70C1-EA81-16B2F7CE6B23}|Assembly-CSharp.csproj|C:\\Game Unity\\DefendTheRealm\\assets\\_project\\scripts\\gameplay\\units\\unitmovement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{0421FA2B-996B-70C1-EA81-16B2F7CE6B23}|Assembly-CSharp.csproj|solutionrelative:assets\\_project\\scripts\\gameplay\\units\\unitmovement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{0421FA2B-996B-70C1-EA81-16B2F7CE6B23}|Assembly-CSharp.csproj|C:\\Game Unity\\DefendTheRealm\\assets\\_project\\scripts\\managers\\gamemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -98,7 +98,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 5,
           "Children": [
             {
               "$type": "Bookmark",
@@ -106,32 +106,33 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "CombatAttackState.cs",
               "DocumentMoniker": "C:\\Game Unity\\DefendTheRealm\\Assets\\_Project\\Scripts\\Gameplay\\Combat\\States\\CombatAttackState.cs",
               "RelativeDocumentMoniker": "Assets\\_Project\\Scripts\\Gameplay\\Combat\\States\\CombatAttackState.cs",
               "ToolTip": "C:\\Game Unity\\DefendTheRealm\\Assets\\_Project\\Scripts\\Gameplay\\Combat\\States\\CombatAttackState.cs",
               "RelativeToolTip": "Assets\\_Project\\Scripts\\Gameplay\\Combat\\States\\CombatAttackState.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAA2AAAAAAAAAA==",
+              "ViewState": "AgIAAAkAAAAAAAAAAIBAwBsAAAA0AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-06-03T01:54:41.718Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 3,
               "Title": "CombatChaseState.cs",
               "DocumentMoniker": "C:\\Game Unity\\DefendTheRealm\\Assets\\_Project\\Scripts\\Gameplay\\Combat\\States\\CombatChaseState.cs",
               "RelativeDocumentMoniker": "Assets\\_Project\\Scripts\\Gameplay\\Combat\\States\\CombatChaseState.cs",
               "ToolTip": "C:\\Game Unity\\DefendTheRealm\\Assets\\_Project\\Scripts\\Gameplay\\Combat\\States\\CombatChaseState.cs",
               "RelativeToolTip": "Assets\\_Project\\Scripts\\Gameplay\\Combat\\States\\CombatChaseState.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAuAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAQAAAArAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-03T01:48:21.485Z"
+              "WhenOpened": "2026-06-03T01:48:21.485Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 4,
               "Title": "CombatIdleState.cs",
               "DocumentMoniker": "C:\\Game Unity\\DefendTheRealm\\Assets\\_Project\\Scripts\\Gameplay\\Combat\\States\\CombatIdleState.cs",
               "RelativeDocumentMoniker": "Assets\\_Project\\Scripts\\Gameplay\\Combat\\States\\CombatIdleState.cs",
@@ -144,32 +145,33 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 2,
               "Title": "CombatState.cs",
               "DocumentMoniker": "C:\\Game Unity\\DefendTheRealm\\Assets\\_Project\\Scripts\\Gameplay\\Combat\\States\\CombatState.cs",
               "RelativeDocumentMoniker": "Assets\\_Project\\Scripts\\Gameplay\\Combat\\States\\CombatState.cs",
               "ToolTip": "C:\\Game Unity\\DefendTheRealm\\Assets\\_Project\\Scripts\\Gameplay\\Combat\\States\\CombatState.cs",
               "RelativeToolTip": "Assets\\_Project\\Scripts\\Gameplay\\Combat\\States\\CombatState.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwA0AAAAgAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-03T01:43:38.262Z"
+              "WhenOpened": "2026-06-03T01:43:38.262Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 0,
               "Title": "CombatUnitController.cs",
               "DocumentMoniker": "C:\\Game Unity\\DefendTheRealm\\Assets\\_Project\\Scripts\\Gameplay\\Combat\\CombatUnitController.cs",
               "RelativeDocumentMoniker": "Assets\\_Project\\Scripts\\Gameplay\\Combat\\CombatUnitController.cs",
               "ToolTip": "C:\\Game Unity\\DefendTheRealm\\Assets\\_Project\\Scripts\\Gameplay\\Combat\\CombatUnitController.cs",
               "RelativeToolTip": "Assets\\_Project\\Scripts\\Gameplay\\Combat\\CombatUnitController.cs",
-              "ViewState": "AgIAACEAAAAAAAAAAAAywFwAAAAFAAAAAAAAAA==",
+              "ViewState": "AgIAAFsAAAAAAAAAAAAAAH8AAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-05-15T08:58:00.02Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 11,
               "Title": "EnemySpawner.cs",
               "DocumentMoniker": "C:\\Game Unity\\DefendTheRealm\\Assets\\_Project\\Scripts\\Gameplay\\Wave\\EnemySpawner.cs",
               "RelativeDocumentMoniker": "Assets\\_Project\\Scripts\\Gameplay\\Wave\\EnemySpawner.cs",
@@ -181,7 +183,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 9,
               "Title": "Health.cs",
               "DocumentMoniker": "C:\\Game Unity\\DefendTheRealm\\Assets\\_Project\\Scripts\\Gameplay\\Health\\Health.cs",
               "RelativeDocumentMoniker": "Assets\\_Project\\Scripts\\Gameplay\\Health\\Health.cs",
@@ -193,7 +195,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 6,
               "Title": "EnemyController.cs",
               "DocumentMoniker": "C:\\Game Unity\\DefendTheRealm\\Assets\\_Project\\Scripts\\Gameplay\\Enemy\\EnemyController.cs",
               "RelativeDocumentMoniker": "Assets\\_Project\\Scripts\\Gameplay\\Enemy\\EnemyController.cs",
@@ -217,7 +219,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 10,
               "Title": "BaseController.cs",
               "DocumentMoniker": "C:\\Game Unity\\DefendTheRealm\\Assets\\_Project\\Scripts\\Gameplay\\Base\\BaseController.cs",
               "RelativeDocumentMoniker": "Assets\\_Project\\Scripts\\Gameplay\\Base\\BaseController.cs",
@@ -241,7 +243,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 12,
               "Title": "ResourceNode.cs",
               "DocumentMoniker": "C:\\Game Unity\\DefendTheRealm\\Assets\\_Project\\Scripts\\Gameplay\\Resource\\ResourceNode.cs",
               "RelativeDocumentMoniker": "Assets\\_Project\\Scripts\\Gameplay\\Resource\\ResourceNode.cs",
@@ -253,7 +255,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
+              "DocumentIndex": 13,
               "Title": "ResourceType.cs",
               "DocumentMoniker": "C:\\Game Unity\\DefendTheRealm\\Assets\\_Project\\Scripts\\Gameplay\\Resource\\ResourceType.cs",
               "RelativeDocumentMoniker": "Assets\\_Project\\Scripts\\Gameplay\\Resource\\ResourceType.cs",
@@ -277,7 +279,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 7,
               "Title": "PawnIdleState.cs",
               "DocumentMoniker": "C:\\Game Unity\\DefendTheRealm\\Assets\\_Project\\Scripts\\Gameplay\\Pawn\\States\\PawnIdleState.cs",
               "RelativeDocumentMoniker": "Assets\\_Project\\Scripts\\Gameplay\\Pawn\\States\\PawnIdleState.cs",
@@ -289,7 +291,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 8,
               "Title": "PawnState.cs",
               "DocumentMoniker": "C:\\Game Unity\\DefendTheRealm\\Assets\\_Project\\Scripts\\Gameplay\\Pawn\\PawnState.cs",
               "RelativeDocumentMoniker": "Assets\\_Project\\Scripts\\Gameplay\\Pawn\\PawnState.cs",
@@ -349,15 +351,16 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
+              "DocumentIndex": 5,
               "Title": "UnitMovement.cs",
               "DocumentMoniker": "C:\\Game Unity\\DefendTheRealm\\Assets\\_Project\\Scripts\\Gameplay\\Units\\UnitMovement.cs",
               "RelativeDocumentMoniker": "Assets\\_Project\\Scripts\\Gameplay\\Units\\UnitMovement.cs",
               "ToolTip": "C:\\Game Unity\\DefendTheRealm\\Assets\\_Project\\Scripts\\Gameplay\\Units\\UnitMovement.cs",
               "RelativeToolTip": "Assets\\_Project\\Scripts\\Gameplay\\Units\\UnitMovement.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAANAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAZAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-05T11:35:08.673Z"
+              "WhenOpened": "2026-05-05T11:35:08.673Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",

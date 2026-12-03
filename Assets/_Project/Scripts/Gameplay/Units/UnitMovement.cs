@@ -1,11 +1,8 @@
-﻿using System;
-using System.Collections;
-using System.Collections.Generic;
-using UnityEngine;
+﻿using UnityEngine;
 
 public class UnitMovement : MonoBehaviour   // xử lý di chuyển
 {
-    [SerializeField] float moveSpeed = 3f;
+    [SerializeField] private float moveSpeed = 3f;
     private Vector3 _targetPos;
     private bool isMoving = false;
     
