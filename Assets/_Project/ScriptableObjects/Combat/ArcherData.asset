@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: aebfc4ce24d12a441b441d22deac33a3, type: 3}
   m_Name: ArcherData
   m_EditorClassIdentifier: 
-  detectionRange: 5
-  damage: 10
-  attackRange: 1.5
-  attackCooldown: 1
+  detectionRange: 7
+  damage: 8
+  attackRange: 6
+  attackCooldown: 1.5

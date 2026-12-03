@@ -13,6 +13,6 @@ MonoBehaviour:
   m_Name: LancerData
   m_EditorClassIdentifier: 
   detectionRange: 5
-  damage: 10
-  attackRange: 1.5
-  attackCooldown: 1
+  damage: 12
+  attackRange: 2.5
+  attackCooldown: 1.3
