@@ -15,6 +15,11 @@ public class UnitMovement : MonoBehaviour   // xử lý di chuyển
         isMoving = true;
     }
 
+    public void Stop()
+    {
+        isMoving = false;
+    }
+
     private void Update()
     {
         if (!isMoving) return;

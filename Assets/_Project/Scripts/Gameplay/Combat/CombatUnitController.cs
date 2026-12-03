@@ -28,9 +28,7 @@ public class CombatUnitController : MonoBehaviour
     {
         movement = GetComponent<UnitMovement>();
 
-        ChangeState(
-            new CombatIdleState(this)
-        );
+        ChangeState(new CombatIdleState(this));
     }
 
     public void ChangeState(CombatState newState)
@@ -45,9 +43,9 @@ public class CombatUnitController : MonoBehaviour
         currentState.Enter();
     }
 
-    private void Update()
+    public void StopMovement()
     {
-        currentState.Update();
+        movement.Stop();
     }
 
     public void MoveToTarget()
@@ -58,6 +56,11 @@ public class CombatUnitController : MonoBehaviour
         }
 
         movement.MoveTo(currentTarget.transform.position);
+    }
+
+    public void ResetAttackTimer()
+    {
+        attackTimer = 0f;
     }
 
     public void FindTarget()
@@ -115,6 +118,11 @@ public class CombatUnitController : MonoBehaviour
                 return;
             }
         }
+    }
+
+    private void Update()
+    {
+        currentState.Update();
     }
 
 }

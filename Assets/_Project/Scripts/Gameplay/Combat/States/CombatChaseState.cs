@@ -12,6 +12,7 @@ public class CombatChaseState : CombatState
     public override void Enter()
     {
         Debug.Log("Combat Unit Entered Chase State");
+        combatUnit.MoveToTarget();
     }
 
     public override void Update()
@@ -21,7 +22,6 @@ public class CombatChaseState : CombatState
             combatUnit.ChangeState(new CombatIdleState(combatUnit));
             return;
         }
-        combatUnit.MoveToTarget();
 
         float distance = Vector3.Distance(combatUnit.transform.position, combatUnit.CurrentTarget.transform.position);
 
